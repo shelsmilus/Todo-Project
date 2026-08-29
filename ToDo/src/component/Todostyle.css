@@ -1,0 +1,100 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container-todo{
+    background: darkgreen;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: fit-content;
+    border: 1px solid white;
+    margin: auto;
+}
+.todo-hearder{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    
+}
+.todo-hearder h1{
+    background: transparent;
+    border-radius: 7px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+    margin: 6px 6px 9px 0px;
+}
+hr{
+    width: 80px;
+    color: #fff;
+    margin: auto;
+    height: 4px;
+    border-radius: 7px;
+    background: #fff;
+    margin-bottom: 20px;
+}
+.todoform{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    padding: 30px;
+    margin-bottom: 60px;
+}
+.todoform input{
+    flex: 1;
+    height: 30px;
+    outline: none;
+}
+.todoform button{
+    width: 70px;
+    height: 33px;
+    font-size: 20px;
+    font-weight: 500;
+    background: darkgray;
+    color: #fff;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.todo-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 30px;
+    gap: 20px;
+}
+.todo-section input{
+    width: 0.7cm;
+    height: 0.7cm;
+    margin-top: 20px;
+}
+.todotext{
+    background: burlywood;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    font-size: 25px;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border: 1px solid seashell;
+    text-align: center;
+    border-radius: 8px;
+    
+}
+.todobtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 14px;
+}
+.todobtn img{
+    width: 0.7cm;
+    height: 0.8cm;
+    
+    object-fit: cover;
+}
